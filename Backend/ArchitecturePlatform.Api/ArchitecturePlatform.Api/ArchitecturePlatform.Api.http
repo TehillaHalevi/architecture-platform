@@ -1,0 +1,104 @@
+@ArchitecturePlatform.Api_HostAddress = http://localhost:5045
+
+GET {{ArchitecturePlatform.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST https://localhost:7259/api/projects
+Content-Type: application/json
+
+{
+  "architectUserId": 1,
+"creationOperationId": "5f9f207e-b718-41c8-9281-33f1d805a734",
+"projectName": "שיפוץ מטבח",
+  "clientName": "תהילה הלוי",
+  "clientEmail": "test@example.com",
+  "clientPhone": "0536734427",
+  "locationOrNote": null
+}
+
+###
+
+POST https://localhost:7259/api/projects/4/stages
+Content-Type: application/json
+
+{
+  "stageName": "מדידות",
+  "sortOrder": 1
+}
+
+###
+PUT https://localhost:7259/api/projects/2/current-stage/2
+
+###
+PUT https://localhost:7259/api/projects/2/stages/2/status
+Content-Type: application/json
+
+{
+  "status": 2
+}
+
+
+###
+PUT https://localhost:7259/api/projects/2/stages/2/status
+Content-Type: application/json
+
+{
+  "status": 4
+}
+###
+POST https://localhost:7259/api/projects/2/sketches
+Content-Type: application/json
+
+{
+  "sketchName": "תכנון המטבח"
+}
+
+###
+PUT https://localhost:7259/api/projects/2
+Content-Type: application/json
+
+{
+  "projectName": "פרויקט בדיקה מעודכן",
+  "clientName": "לקוח בדיקה",
+  "clientEmail": "test@example.com",
+  "clientPhone": "0500000000",
+  "locationOrNote": "הערה מעודכנת"
+}
+
+###
+PUT https://localhost:7259/api/projects/2/stages/2
+Content-Type: application/json
+
+{
+  "stageName": "תכנון מעודכן",
+  "sortOrder": 1,
+  "dueAt": "2026-12-15T17:00:00+02:00"
+}
+
+###
+PUT https://localhost:7259/api/projects/2/stages/2/status
+Content-Type: application/json
+
+{
+  "status": 3
+}
+
+
+
+@sketchApi = https://localhost:7259
+@testProjectId = 2
+
+###
+# 1. יצירת סקיצה חדשה
+POST https://localhost:7259/api/projects/2/sketches
+Content-Type: application/json
+
+{
+  "sketchName": "סקיצת בדיקת PDF"
+}
+
+###
+# 2. רשימת הסקיצות של הפרויקט
+GET {{sketchApi}}/api/projects/{{testProjectId}}/sketches

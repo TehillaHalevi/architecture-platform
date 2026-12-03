@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\Backend\\ArchitecturePlatform.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E340A1BF-309D-4124-48A5-9ACEC8E9162D}|ArchitecturePlatform.Api\\ArchitecturePlatform.Api.csproj|d:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\backend\\architectureplatform.api\\architectureplatform.api\\data\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E340A1BF-309D-4124-48A5-9ACEC8E9162D}|ArchitecturePlatform.Api\\ArchitecturePlatform.Api.csproj|solutionrelative:architectureplatform.api\\data\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E340A1BF-309D-4124-48A5-9ACEC8E9162D}|ArchitecturePlatform.Api\\ArchitecturePlatform.Api.csproj|d:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\backend\\architectureplatform.api\\architectureplatform.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E340A1BF-309D-4124-48A5-9ACEC8E9162D}|ArchitecturePlatform.Api\\ArchitecturePlatform.Api.csproj|solutionrelative:architectureplatform.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E340A1BF-309D-4124-48A5-9ACEC8E9162D}|ArchitecturePlatform.Api\\ArchitecturePlatform.Api.csproj|d:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\backend\\architectureplatform.api\\architectureplatform.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E340A1BF-309D-4124-48A5-9ACEC8E9162D}|ArchitecturePlatform.Api\\ArchitecturePlatform.Api.csproj|solutionrelative:architectureplatform.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "D:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\Backend\\ArchitecturePlatform.Api\\ArchitecturePlatform.Api\\Data\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "ArchitecturePlatform.Api\\Data\\ProjectRepository.cs",
+              "ToolTip": "D:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\Backend\\ArchitecturePlatform.Api\\ArchitecturePlatform.Api\\Data\\ProjectRepository.cs",
+              "RelativeToolTip": "ArchitecturePlatform.Api\\Data\\ProjectRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA7wC4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:30:39.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\Backend\\ArchitecturePlatform.Api\\ArchitecturePlatform.Api\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "ArchitecturePlatform.Api\\Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\Backend\\ArchitecturePlatform.Api\\ArchitecturePlatform.Api\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "ArchitecturePlatform.Api\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:28:56.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\Backend\\ArchitecturePlatform.Api\\ArchitecturePlatform.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ArchitecturePlatform.Api\\Program.cs",
+              "ToolTip": "D:\\\u05EA\u05DB\u05E0\u05D5\u05EA\\\u05D9\u05D3_\u05EA\u05E9\u05E4\u05D6\\pilot architecture-platform\\Backend\\ArchitecturePlatform.Api\\ArchitecturePlatform.Api\\Program.cs",
+              "RelativeToolTip": "ArchitecturePlatform.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:26:53.627Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
