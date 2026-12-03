@@ -13,6 +13,7 @@ builder.Services.AddControllers();
 builder.Services.AddScoped<ProjectRepository>();
 builder.Services.AddScoped<SketchRepository>();
 builder.Services.AddScoped<ApprovalRepository>();
+builder.Services.AddScoped<UserRepository>();
 builder.Services.AddOpenApi();
 
 // רושמים שירותי הזדהות וקובעים שה־cookie הוא ברירת המחדל לזיהוי משתמש בבקשות הבאות.
@@ -73,17 +74,30 @@ if (app.Environment.IsDevelopment())
 
     // ASP.NET Core מספק את user, שמייצג את זהות המשתמש בבקשה הנוכחית.
     // בבקשות שאחרי הכניסה, הזהות משוחזרת מעוגיית ההתחברות.
-    app.MapGet("/api/me", (ClaimsPrincipal user) =>
-        // משתמש מזוהה מקבל 200 עם שם ואימייל. ללא התחברות מוחזר 401.
-        user.Identity?.IsAuthenticated == true
-            ? Results.Ok(new
-            {
-                name = user.Identity.Name,
+    // מזהה את חשבון Google מתוך ההתחברות ומחפשת את מזהה המשתמש בפורטל.
+    app.MapGet("/api/me", async Task<IResult> (
+        ClaimsPrincipal user,
+        UserRepository users,
+        CancellationToken cancellationToken) =>
+    {
+        var googleSubject = user.FindFirstValue(ClaimTypes.NameIdentifier);
 
-                // קוראים את האימייל מתוך פרטי הזהות. אם הוא חסר, יוחזר null.
-                email = user.FindFirstValue(ClaimTypes.Email)
-            })
-            : Results.Unauthorized());
+        if (user.Identity?.IsAuthenticated != true ||
+            string.IsNullOrWhiteSpace(googleSubject))
+        {
+            return Results.Unauthorized();
+        }
+
+        var userId = await users.FindUserIdByGoogleSubjectAsync(
+            googleSubject, cancellationToken);
+
+        return Results.Ok(new
+        {
+            name = user.Identity.Name,
+            email = user.FindFirstValue(ClaimTypes.Email),
+            userId
+        });
+    });
 }
 
 app.Run();
