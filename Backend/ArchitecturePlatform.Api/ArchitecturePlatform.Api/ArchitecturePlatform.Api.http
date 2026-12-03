@@ -186,10 +186,36 @@ Content-Type: application/json
 GET https://localhost:7259/api/correction-requests/7
 
 ###
-POST https://localhost:7259/api/approval-requests/4/decision
+POST https://localhost:7259/api/sketch-versions/8/approval-requests
+Content-Type: application/json
+
+{
+  "approverProjectMemberId": 2,
+  "instructions": "בדיקת הרשאת אישור"
+}
+
+###
+POST https://localhost:7259/api/approval-requests/5/decision
 Content-Type: application/json
 
 {
   "userId": 1,
   "decision": "approve"
 }
+
+###
+GET https://localhost:7259/api/approval-requests/5
+
+###
+PATCH https://localhost:7259/api/approval-requests/5
+Content-Type: application/json
+
+{
+  "dueAt": "2026-12-15T17:00:00+02:00"
+}
+
+###
+GET https://localhost:7259/api/approval-requests/5
+
+###
+POST https://localhost:7259/api/approval-requests/5/cancel
