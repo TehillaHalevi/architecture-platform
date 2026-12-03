@@ -8,6 +8,7 @@ builder.Services.AddControllers();
 // מאפשר לבקרים לקבל את מחלקת הגישה לנתונים.
 builder.Services.AddScoped<ProjectRepository>();
 builder.Services.AddScoped<SketchRepository>();
+builder.Services.AddScoped<ApprovalRepository>();
 builder.Services.AddOpenApi();
 
 var app = builder.Build();

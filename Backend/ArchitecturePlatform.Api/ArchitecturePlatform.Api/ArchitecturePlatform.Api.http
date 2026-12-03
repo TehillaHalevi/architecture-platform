@@ -102,3 +102,94 @@ Content-Type: application/json
 ###
 # 2. רשימת הסקיצות של הפרויקט
 GET {{sketchApi}}/api/projects/{{testProjectId}}/sketches
+
+###
+POST https://localhost:7259/api/sketch-versions/6/publish
+
+###
+POST https://localhost:7259/api/sketch-versions/7/publish
+
+###
+PUT https://localhost:7259/api/sketches/4/current-version
+Content-Type: application/json
+
+{
+  "sketchVersionId": 6
+}
+
+###
+POST https://localhost:7259/api/sketch-versions/6/withdraw
+
+POST https://localhost:7259/api/sketch-versions/2/approval-requests
+Content-Type: application/json
+
+{
+  "approverProjectMemberId": 2,
+  "instructions": "נא לבדוק את הסקיצה"
+}
+
+###
+POST https://localhost:7259/api/approval-requests/2/decision
+Content-Type: application/json
+
+{
+  "userId": 3,
+  "decision": "approve"
+}
+
+###
+POST https://localhost:7259/api/approval-requests/2/decision
+Content-Type: application/json
+
+{
+  "userId": 3,
+  "decision": "approve"
+}
+
+###
+POST https://localhost:7259/api/sketch-versions/2/approval-requests
+Content-Type: application/json
+
+{
+  "approverProjectMemberId": 2,
+  "instructions": "בדיקה של מסלול בקשת תיקון"
+}
+
+  ###
+POST https://localhost:7259/api/approval-requests/4/decision
+Content-Type: application/json
+
+{
+  "userId": 3,
+  "decision": "request-correction",
+  "description": "נא לעדכן את המידות בסקיצה"
+}
+
+###
+GET https://localhost:7259/api/approval-requests/4
+
+###
+GET https://localhost:7259/api/correction-requests/7
+
+###
+POST https://localhost:7259/api/sketch-versions/8/publish
+
+###
+POST https://localhost:7259/api/correction-requests/7/resolve
+Content-Type: application/json
+
+{
+  "sketchVersionId": 8
+}
+
+###
+GET https://localhost:7259/api/correction-requests/7
+
+###
+POST https://localhost:7259/api/approval-requests/4/decision
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "decision": "approve"
+}
